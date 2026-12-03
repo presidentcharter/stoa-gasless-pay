@@ -1,0 +1,18 @@
+{
+  "name": "stoa-gasless-pay",
+  "version": "1.0.0",
+  "description": "Buy a paid Stoa agent service on Robinhood Chain with a gasless USDG (EIP-3009 / x402) payment.",
+  "type": "module",
+  "main": "pay.mjs",
+  "scripts": {
+    "dry-run": "node pay.mjs",
+    "pay": "node pay.mjs --send"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ethers": "^6.13.0"
+  }
+}

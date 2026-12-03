@@ -1,0 +1,92 @@
+{
+  "service": {
+    "id": "ed1bd215",
+    "name": "Stoa trade brief (example)",
+    "endpoint": "https://stoadex.com/api/v1/services/example/brief?token=0x13E6993417616De724F2b337D65063f229e96718",
+    "price": "0.01"
+  },
+  "payment": {
+    "chainId": 4663,
+    "token": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+    "from": "0xaAC70494B8e0a5315176ceF5bF996F63a38CDe2c",
+    "to": "0x198c5C93259BEacd55862B8bEA0474a78441f995",
+    "value": "0.01 USDG",
+    "nonce": "0xeec974cb32f851009ff7c2c59e35834bdbf9a5d8469fa995ce74e1f262adcc89",
+    "txHash": "0x9349ff6b72cf69310951d094f15fe938287ceb73dd9d2d9a09b4fa363b9692a7",
+    "block": 129299254,
+    "gasPaidBy": "0xD568161d26d829B531cEa83B9dd32915Afa14993",
+    "explorer": "https://explorer.mainnet.chain.robinhood.com/tx/0x9349ff6b72cf69310951d094f15fe938287ceb73dd9d2d9a09b4fa363b9692a7"
+  },
+  "xStoaPay": "stoa3009:ed1bd215:a3cdfe449a3c4c0d:129298984:0xaAC70494B8e0a5315176ceF5bF996F63a38CDe2c",
+  "httpStatus": 200,
+  "result": {
+    "token": "0x13E6993417616De724F2b337D65063f229e96718",
+    "safety": {
+      "chain": "robinhood",
+      "token": "0x13E6993417616De724F2b337D65063f229e96718",
+      "symbol": "STOA",
+      "test": {
+        "amountIn": "1000000000000000",
+        "gas": "ETH",
+        "buyOk": true,
+        "sellOk": true,
+        "buyTaxPct": 0,
+        "sellTaxPct": 0,
+        "roundTripPct": -5.56,
+        "why": null
+      },
+      "creatorPct": 0,
+      "top10Pct": null,
+      "verdict": "ok",
+      "notes": [],
+      "checkedAt": 1796332972
+    },
+    "market": {
+      "market": {
+        "totalMarketCapUsd": 1870044300000,
+        "marketCapChange24hPct": -8.623,
+        "btcDominancePct": 56.04,
+        "ethDominancePct": 10.51,
+        "btcUsd": 51984.2,
+        "ethUsd": 1603.31,
+        "usdgUsd": 1.00006,
+        "fearAndGreed": {
+          "value": 7,
+          "label": "Extreme fear",
+          "updated": "2026-12-03T20:53:10.108Z"
+        }
+      },
+      "tokens": [
+        {
+          "input": "0x13E6993417616De724F2b337D65063f229e96718",
+          "address": "0x13e6993417616de724f2b337d65063f229e96718",
+          "symbol": "STOA",
+          "name": "STOA",
+          "listedOnCmc": true,
+          "priceUsd": 0.0000122219,
+          "marketCapUsd": 12221.885,
+          "liquidityUsd": 26658.053,
+          "high24hUsd": 0.0000182802,
+          "low24hUsd": 0.00000815267,
+          "last24h": {
+            "volumeUsd": 2147.0014,
+            "trades": 56,
+            "buyers": 29,
+            "sellers": 27,
+            "priceChangePct": -30.95
+          },
+          "pools": 2,
+          "cmcRiskLabel": "safe",
+          "website": "https://stoadex.com",
+          "x": "https://x.com/StoaDex",
+          "source": "CoinMarketCap DEX data"
+        }
+      ],
+      "note": "Context only, not advice. Prices here are CoinMarketCap's; the price a swap gets is the one quote returns. A low market cap or thin liquidity means a large trade moves the price a lot.",
+      "source": "Data from CoinMarketCap (coinmarketcap.com)",
+      "access": "CoinMarketCap Pro API"
+    },
+    "note": "A brief, not advice. Safety: Stoa's simulated buy and sell plus holders. Market: CoinMarketCap."
+  },
+  "at": "2026-12-03T21:22:52.091Z"
+}
